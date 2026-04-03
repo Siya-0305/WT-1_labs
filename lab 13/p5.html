@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Digit Separation and Multiplication</title>
+</head>
+<body>
+  <script>
+    let num = parseInt(prompt("Enter a 2-digit number: "));
+    let firstDigit = Math.floor(num / 10); 
+    let secondDigit = num % 10;           
+    let result = 1;
+    for (let i = 1; i <= secondDigit; i++) {
+      result *= firstDigit;
+    }
+    document.write("Number entered: " + num + "<br>");
+    document.write("First Digit: " + firstDigit + "<br>");
+    document.write("Second Digit: " + secondDigit + "<br>");
+    document.write(firstDigit + " multiplied by itself " + secondDigit + " times = " + result);
+  </script>
+</body>
+</html>

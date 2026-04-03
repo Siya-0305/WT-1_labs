@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive Font and Image</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* By Default */
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        img {
+            width: 500px;
+            height: auto;
+        }
+
+        /* Tablet Size */
+        @media (min-width: 601px) and (max-width: 1024px) {
+
+            p {
+                font-size: 18px;
+            }
+
+            img {
+                width: 350px;
+            }
+        }
+
+        /* Mobile Size */
+        @media (max-width: 600px) {
+            p {
+                font-size: 16px;
+            }
+
+            img {
+                width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <p>Domain forwarding, also known as pointing or redirecting, 
+       lets you send visitors who enter your domain name to any 
+       website you choose.</p>
+    <img src="https://searchengineland.com/wp-content/seloads/2014/08/photos-images-pictures-ss-1920.jpg" alt="Responsive Image">
+</body>
+</html>

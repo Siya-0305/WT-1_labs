@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+</head>
+<body>
+
+	<script>
+		// Destructure Of Array...
+
+		var arr = [101,"Riddhi",23010101193,"abc@abc.com"];
+
+		const [rNo,Name,eNo,eMail] =  arr;
+
+		document.write("Roll No : "+rNo);
+
+		//Destructure Of Object...
+
+		var student = {
+			name : "Hetvi",
+			rNo : 101,
+			eNo : 23010101193,
+			city : "rajkot"
+		}
+
+		const {name} = student;
+
+	    document.write("Name : "+name);
+	</script>
+
+</body>
+</html>

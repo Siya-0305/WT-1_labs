@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title></title>
+</head>
+<body>
+  <h2>Convert Number to Words</h2>
+  <div id="result"></div>
+
+  <script>
+    function numberToWords(num) {
+      const ones = ["zero","one","two","three","four","five","six","seven","eight","nine",
+                    "ten","eleven","twelve","thirteen","fourteen","fifteen","sixteen",
+                    "seventeen","eighteen","nineteen"];
+      const tens = ["", "", "twenty","thirty","forty","fifty","sixty","seventy","eighty","ninety"];
+
+      if (num < 20) {
+        return ones[num];
+      } 
+      else if (num < 100) {
+        return tens[Math.floor(num / 10)] + (num % 10 !== 0 ? " " + ones[num % 10] : "");
+      } 
+      else {
+        let hundredPart = ones[Math.floor(num / 100)] + " hundred";
+        let remainder = num % 100;
+        if (remainder === 0) {
+          return hundredPart;
+        } 
+        else if (remainder < 20) {
+          return hundredPart + " " + ones[remainder];
+        } 
+        else {
+          return hundredPart + " " + tens[Math.floor(remainder / 10)] + 
+                 (remainder % 10 !== 0 ? " " + ones[remainder % 10] : "");
+        }
+      }
+    }
+    let input = prompt("Enter a number (0-999):");
+
+    let resultBox = document.getElementById("result");
+    if (isNaN(input)) {
+      resultBox.innerHTML = "Not a number";
+    } 
+    else {
+      let num = parseInt(input);
+      if (num < 0 || num > 999) {
+        resultBox.innerHTML = "Out of range";
+      } 
+      else {
+        resultBox.innerHTML = "Number in words: " + numberToWords(num);
+      }
+    }
+  </script>
+</body>
+</html>

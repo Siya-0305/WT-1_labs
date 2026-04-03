@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Button move</title>
+</head>
+<body>
+<button id="moveBtn">Programming</button>
+<script src="jquery.min.js"></script>
+</body>
+<script>
+  $(document).ready(function(){
+    $("#moveBtn").click(function(){
+      $(this).animate({
+        marginLeft: '+=200px',
+      }, 600);
+    });
+  });
+</script>
+</html>

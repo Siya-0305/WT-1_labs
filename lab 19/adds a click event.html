@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add click event</title>
+</head>
+
+<body>
+    <script src="jquery.min.js"></script>
+    <ol type="A">
+        <li>Dhosa</li>
+        <li>Pizza</li>
+        <li>Garlic Bread</li>
+    </ol>
+    <script>
+        $(document).ready(
+            function () {
+                $('li').click(function () {
+                    $(this).css('background-color', 'blue')
+                        
+                });
+            }
+        )
+    </script>
+</body>
+
+</html>

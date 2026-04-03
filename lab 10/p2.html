@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-size: 20px;
+            background-color: blueviolet;
+            padding: 20px;
+        }
+        .container{
+            display: flex;
+            gap: 20px;
+        }
+        .box {
+            flex: 2;
+            background-color: lightcoral;
+            padding: 10px;
+            text-align: left;
+        }
+        @media (min-width: 601px) and (max-width: 1024px) {
+            body {
+                background-color: lightgray;
+                font-size: 18px;
+            }
+            .container{
+                flex-direction: column;  
+            }
+             .box {
+                background-color: lightskyblue;
+            }
+        } 
+        @media (max-width: 600px) {
+            body {
+                background-color: lightblue;
+                font-size: 16px;
+            }
+
+            .container {
+                flex-direction: row;
+            }
+
+            .box {
+                background-color: lightpink;
+            }
+        }   
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="box">box1</div>
+        <div class="box">box2</div>
+    </div>
+    <p>Domain forwarding, also known as pointing or redirecting, 
+       lets you send visitors who enter your domain name to any 
+       website you choose.</p>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    <style>
+        #box {
+            width: 100px;
+            height: 100px;
+            background-color:pink;
+            position: relative;
+            animation: moveBox 5s linear infinite alternate;
+        }
+
+        @keyframes moveBox {
+            0%   { left: 0; top: 0; background-color: red; }
+            25%  { left: 300px; top: 0; background-color: yellow; }
+            50%  { left: 300px; top: 300px; background-color: pink; }
+            75%  { left: 0; top: 300px; background-color: cyan; }
+            100% { left: 0; top: 0; background-color: lightblue; }
+        }
+    </style>
+</head>
+<body>
+    <div id="box"></div>
+</body>
+</html>

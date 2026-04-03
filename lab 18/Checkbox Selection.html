@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>Select name</h3>
+    <input type="checkbox" value="Riya" onclick="updateSelection()">  Riya <br>
+    <input type="checkbox" value="Diya" onclick="updateSelection()">  Diya <br>
+    <input type="checkbox" value="Priya" onclick="updateSelection()">  Priya <br>
+    <input type="checkbox" value="Mahek" onclick="updateSelection()">  Mahek <br><br>
+
+    <strong>seelect name</strong>
+    <p id="result" style="font-size: 20px;color: cornflowerblue;"></p>
+    <script>
+        function updateSelection(){
+            var checkbox=document.querySelectorAll("input[type=checkbox]");
+            var selected=[];
+
+            for(var i=0;i<checkbox.length;i++){
+                if(checkbox[i].checked){
+                    selected.push(checkbox[i].value);
+                }
+            }
+            document.getElementById("result").innerText=selected.join(",");
+        }
+    </script>
+</body>
+</html>

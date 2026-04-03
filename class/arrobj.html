@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var monments=[
+    {name:"Taj mahel",state:"Uttar pradesh",yearbuilt:1653},
+    {name:"Qutub Minar",state:"delhi",yearbuilt:1193},
+    {name:"hawa mahel",state:"Rajasthan",yearbuilt:1799},
+    {name:"Konark sun temple",state:"odisha",yearbuilt:1250},
+    {name:"Red fort",state:"Delhi",yearbuilt:1648},
+    {name:"Meenakshi Temple",state:"Tamil nadu",yearbuilt:1623},
+    {name:"Amer fort",state:"Rajesthan",yearbuilt:1592},
+    ];
+    for(let i=0;i<monuments.length;i++){
+         document.write("monuments Name : "+monuments[i].Name);
+    }
+       //add 1 monument at index 3
+       monuments.splice(3,0,{})
+       // delete 1 monument at index 4 and add 2 monuments
+       monuments.splice(4,1,{},{})
+       //delete all monuments after index 2
+       monuments.splice(2)
+    </script>
+</body>
+</html>
+
+<!---show all monuments name
+     show monument which yearbuilt is before 1600
+     add 1 monument at index 3
+     delete 1 monument at index 4 and add 2 monuments
+     delete all monuments after index 2-->

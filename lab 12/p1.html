@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var num1=prompt("Enter a number:");
+       var num2=prompt("Enter a number");
+       var sign=prompt("Enter + for add,-for sub,* for multi,/ for div");
+        var ans=0;
+        switch(sign){
+            case "+":
+                ans=parseInt(num1)+parseInt(num2);
+                break;
+            case "-":
+                ans=parseInt(num1)-parseInt(num2);
+                break;
+            case "*":
+                ans=parseInt(num1)*parseInt(num2);
+                break;
+            case "/":
+                ans=parseInt(num1)/parseInt(num2);
+                break;
+            default:
+                break;
+        }
+        document.write("Answer is: ",ans);
+    </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>jQuery Image Carousel</title>
+  <script src="jquery.min.js"></script>
+  <style>
+    .carousel-img { 
+        display:none;
+     }   
+    .carousel-container {
+         display: inline-block;
+         align-items: center;         
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Image Carousel</h2>
+
+  <div class="carousel-container">
+    <button id="prev">Previous</button>
+
+    <div class="carousel">
+      <img width="300"
+           src="https://image-processor-storage.s3.us-west-2.amazonaws.com/images/3cf61c1011912a2173ea4dfa260f1108/halo-of-neon-ring-illuminated-in-the-stunning-landscape-of-yosemite.jpg"
+           class="carousel-img">
+      <img width="300"
+           src="https://images.unsplash.com/photo-1526779259212-939e64788e3c?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZnJlZSUyMGltYWdlc3xlbnwwfHwwfHx8MA%3D%3D&fm=jpg&q=60&w=3000"
+           class="carousel-img">
+      <img width="300"
+           src="https://images.pexels.com/photos/326055/pexels-photo-326055.jpeg?cs=srgb&dl=pexels-pixabay-326055.jpg&fm=jpg"
+           class="carousel-img">
+    </div>
+
+    <button id="next">Next</button>
+  </div>
+
+  <script>
+    $(function () {
+      let currentIndex = 0;
+      const $imgs = $(".carousel-img");
+      const length   = $imgs.length;
+      const FADE_MS  = 400;
+      const DELAY_MS = 2000;
+
+      $imgs.eq(currentIndex).show();  
+      function show(index) {
+        $imgs.eq(currentIndex).fadeOut(FADE_MS, () => {
+          currentIndex = index;
+          $imgs.eq(currentIndex).fadeIn(FADE_MS);
+        });
+      }
+
+      function next() { show((currentIndex + 1) % length); }
+      function prev() { show((currentIndex - 1 + length) % length); }
+      $("#next").on("click",  resetTimer(next));
+      $("#prev").on("click",  resetTimer(prev));
+
+      let timer = setInterval(next, DELAY_MS);
+
+      function resetTimer(fn) {
+        return function () {
+          clearInterval(timer);
+          fn();
+          timer = setInterval(next, DELAY_MS);
+        };
+      }
+    });
+  </script>
+</body>
+</html>

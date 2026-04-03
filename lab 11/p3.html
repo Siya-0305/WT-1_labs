@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo-Classes & Pseudo-Elements</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 40px;
+    }
+
+    p {
+      font-size: 1.2em;
+      color: #333;
+      transition: color 0.3s ease;
+    }
+
+    /* Default first letter */
+    p::first-letter {
+      font-size: 2em;
+      font-weight: bold;
+      color: #555;
+      transition: color 0.3s ease;
+    }
+
+    p:hover::first-letter {
+      color: #120fba;
+    }
+    
+    p::first-line {
+      font-weight: bold;
+      color: #2c3e50;
+    }
+
+    p::selection {
+      background: #c0ffee;
+      color: #1ef6dc;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>web page</h1>
+  <p>
+    Hover over this paragraph to see the first letter change color. 
+    This example demonstrates the use of pseudo-elements with pseudo-classes 
+    to create dynamic, stylish effects using only CSS.
+  </p>
+
+</body>
+</html>

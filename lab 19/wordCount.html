@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>wordCount</title>
+</head>
+
+<body>
+    <script src="jquery.min.js"></script>
+    <textarea id="textarea"></textarea>
+    <button id="button">count</button>
+    <p id="displayCount"></p>
+    <script>
+        $(document).ready(
+            $("#button").click(function () {
+                $("#displayCount").text(
+                    $("#textarea")
+                    .val()
+                    .trim()
+                    .length
+                )
+            })
+        )
+    </script>
+</body>
+</html>

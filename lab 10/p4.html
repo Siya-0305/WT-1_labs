@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout - 1 (Responsive)</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      border: 2px solid blue;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+      background-color: #f9f9f9;
+      border-bottom: 2px solid purple;
+    }
+
+    .logo {
+      border: 2px solid red;
+      padding: 10px;
+      font-weight: bold;
+    }
+
+    nav a {
+      margin: 0 10px;
+      color: blue;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .main {
+      display: flex;
+      flex: 1;
+    }
+
+    .sidebar {
+      width: 200px;
+      border-right: 2px solid orange;
+      padding: 10px;
+    }
+
+    .sidebar button {
+      width: 100%;
+      margin-bottom: 10px;
+      padding: 10px;
+      border: 2px solid gray;
+      background-color: #eaeaea;
+      font-weight: bold;
+    }
+
+    .content {
+      flex: 1;
+      border-left: 2px solid green;
+      padding: 10px;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      border: 2px solid purple;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+
+    .box {
+      border: 2px dotted red;
+      flex: 1 1 30%;
+      min-width: 150px;
+      height: 100px;
+    }
+
+    .footer {
+      border-top: 2px solid darkblue;
+      text-align: center;
+      padding: 10px;
+    }
+    @media (max-width: 600px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid orange;
+      }
+
+      .content {
+        border-left: none;
+        border-top: 2px solid darkturquoise;
+      }
+
+      .box {
+        flex: 1 1 100%;
+      }
+
+      nav {
+        margin-top: 10px;
+      }
+    }
+
+    @media (min-width: 601px) and (max-width: 1024px) {
+      .main {
+        flex-direction: column;
+      }
+
+      .sidebar {
+        width: 100%;
+        border-right: none;
+        border-bottom: 2px solid orange;
+      }
+
+      .content {
+        border-left: none;
+        border-top: 2px solid green;
+      }
+
+      .box {
+        flex: 1 1 45%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">Logo Here</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <div class="main">
+      <div class="sidebar">
+        <button>RESULT</button>
+        <button>APPLY</button>
+        <button>NEWS</button>
+      </div>
+
+      <div class="content">
+        <div class="row">
+          <div class="box"></div>
+          <div class="box"></div>
+        </div>
+        <div class="row">
+          <div class="box"></div>
+          <div class="box"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">Footer</div>
+  </div>
+</body>
+</html>

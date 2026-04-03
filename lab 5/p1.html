@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <legend>Student Details</legend>
+            <caption><h1 align="center">Student Registration</h1></caption>
+            <table align="center">
+                <tr>
+                  <td>Full Name:</td>
+                    <td>
+                        <input type="text" name="name" placeholder="Enter your name" >
+                    </td>
+                </tr>
+                <tr>
+                    <td>Email:</td>
+                    <td>
+                        <input type="text" name="Email" placeholder="Enter your Email" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Mobile no:</td>
+                    <td>
+                        <input type="text" pattern="[0-9]{10}" name="Mobile" placeholder="Enter Mobile no" required>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Address</td>
+                   <td>
+                     <textarea cols="20" rows="10" placeholder="Enter Address"></textarea>
+                   </td> 
+                </tr>
+                <tr>
+                    <td>Nationality</td>
+                    <td>
+                        <input type="text" name="Nationality" placeholder="Enter your Nationality">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Date of Birth</td>
+                    <td>
+                        <input type="date" name="date">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" name="gender" value="male">
+                         Male
+                        <input type="radio" name="gender" value="female">
+                        Female
+                    </td>
+                </tr>
+                <tr>
+                    <td>Highest Degree</td>
+                    <td>
+                       <select>
+                        <option>select degree</option>
+                        <option>Btech</option>
+                        <option>Mtech</option>
+                        <option>diploma</option>
+                       </select> 
+                    </td>
+                </tr>
+                <tr>
+                    <td>CPI</td>
+                    <td>
+                        <input type="text" pattern="[0-9]{2}.[0-9]{2}" name="CPI">
+                    </td>
+                </tr>
+                <tr>
+                    <td>University</td>
+                    <td>
+                        <input type="text" name="University">
+                    </td>
+                </tr>
+                <tr>
+                    <td>Passing year</td>
+                    <td>
+                    <select>
+                        <option>select your passing year</option>
+                        <option>2021</option>
+                        <option>2022</option>
+                        <option>2023</option>
+                        <option>2024</option>
+                        <option>2025</option>
+                    </select>
+                    </td>
+                </tr>
+                <tr align="center">
+                    <td colspan="2">
+                   <button type="submit">submit</button>
+                   <button type="cancle">cancle</button>
+                   </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fade In Out</title>
+</head>
+
+<body>
+    <script src="jquery.min.js"></script>
+    <ol type="I">
+        <li>Dhosa</li>
+        <li>Pizza</li>
+        <li>Garlic Bread</li>
+    </ol>
+    <script>
+        $(document).ready(
+            function () {
+                $('li').click(function () {
+                    $(this).css('background-color', 'blue')
+                        .slideUp(600, function () {
+                            $(this).fadeOut();
+                        });
+                });
+            }
+        )
+    </script>
+</body>
+
+</html>

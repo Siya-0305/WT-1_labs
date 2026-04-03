@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Apply fruits array</h1>
+    <button onclick="showNext()">showNext</button>
+    <button onclick="showAll()">showAll</button>
+    <button onclick="showRandom()">showRandom</button>
+    <div id="display"></div>
+    <script>
+        const fruits=['banana','apple','mango','grapes']
+        let temp=0
+        function showNext(){
+            if(temp<fruits.length){
+                document.getElementById('display').textContent=fruits[temp]
+                temp++
+            }
+            else{
+                 document.getElementById('display').textContent="No more fruits"
+            }
+        }
+        function showAll(){
+            document.getElementById('display').textContent=fruits.join(',')
+        }
+        function showRandom(){
+            const randomIndex = math.floor(math.random()*fruits.length)
+            document.getElementById('display').textContent=fruits[randomIndex]
+        }
+    </script>
+</body>
+</html>

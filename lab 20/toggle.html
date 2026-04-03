@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Accordion Effect</title>
+</head>
+
+<body>
+    <script src="jquery.min.js"></script>
+    <hr>
+      <div class="accordion">
+        <h3 class="accordion-header">Section 1: Introduction</h3>
+        <div class="accordion-content">
+            <p>Hello world! This is an example of accordion content.</p>
+            <img src="images.jpeg" alt="Sample Image">
+        </div>
+        <h3 class="accordion-header">Section 2: About Darshan University</h3>
+        <div class="accordion-content">
+            <p>Darshan University is one of the leading universities offering engineering and computer science programs.</p>
+            <ul>
+                <li>Located in Rajkot, Gujarat</li>
+                <li>Modern infrastructure</li>
+                <li>Experienced faculty</li>
+            </ul>
+        </div>
+
+        <h3 class="accordion-header">Section 3: Semester 3 Subjects</h3>
+        <div class="accordion-content">
+            <p>Subjects for Semester 3:</p>
+            <ol>
+                <li>Data Structures</li>
+                <li>Database Management System</li>
+                <li>Web Technology</li>
+                <li>Operating Systems</li>
+            </ol>
+        </div>
+    </div>
+    <hr>
+</body>
+<script>
+    $(document).ready(function () {
+        $(".accordion-header").click(function(){
+            $(this).next('.accordion-content')
+            .toggle()
+            .siblings('.accordion-content')
+            .hide()
+        })
+        $(".accordion-content").hide()
+   });
+
+</script>
+</html>

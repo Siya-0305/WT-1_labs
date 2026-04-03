@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Button element</title>
+</head>
+<body>
+<script src="jquery.min.js"></script>
+  <button id="myButton">Darshan university</button>
+  <p id="message"></p>
+
+  <script>
+    $(document).ready(function () {
+      $('#myButton').click(function () {
+        $('#message').text('Hello world');
+      });
+    });
+  </script>
+</body>
+</html>
